@@ -63,3 +63,44 @@ createdb etf_analysis
 4.Ejecutar aplicación
 
 python run_dynamic.py
+
+
+Estructura del Proyecto
+text
+.
+├── data_collection/     # Scrapers y listas de ETFs
+├── database/            # Modelos y manejador de BD
+├── dashboard/           # Aplicación Dash
+├── scripts/             # Scripts utilitarios
+├── docker-compose.yml   # Configuración Docker
+├── Dockerfile          # Imagen Docker
+└── requirements.txt    # Dependencias Python
+🔄 Actualizaciones Automáticas
+El sistema se actualiza automáticamente:
+
+Diariamente a las 2:00 AM
+
+Días de semana a las 10:00 AM (post-market)
+
+👨‍💻 Autor
+Patricio Alvial
+
+GitHub: @TuUsuario
+
+LinkedIn: Patricio Alvial
+
+📄 Licencia
+© 2026 Patricio Alvial - Todos los derechos reservados
+
+🤝 Contribuciones
+Las contribuciones son bienvenidas. Por favor:
+
+Fork el proyecto
+
+Crea tu rama de características (git checkout -b feature/AmazingFeature)
+
+Commit tus cambios (git commit -m 'Add AmazingFeature')
+
+Push a la rama (git push origin feature/AmazingFeature)
+
+Abre un Pull Request
