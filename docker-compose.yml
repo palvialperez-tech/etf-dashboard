@@ -1,0 +1,61 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: etf_postgres
+    environment:
+      POSTGRES_DB: ${DB_NAME:-etf_analysis}
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres123}
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "5433:5432"  # Usamos 5433 para evitar conflictos con PostgreSQL local
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./scripts/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - etf_network
+    restart: unless-stopped
+
+  etf_dashboard:
+    build: .
+    container_name: etf_dashboard
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-etf_analysis}
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-postgres123}
+      TZ: America/Santiago
+    ports:
+      - "8050:8050"
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    command: >
+      sh -c "./scripts/wait-for-postgres.sh postgres
+      && python scripts/init_db.py
+      && python dynamic_ranking.py
+      && python run_dynamic.py"
+    networks:
+      - etf_network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    name: etf_postgres_data
+
+networks:
+  etf_network:
+    name: etf_network
+    driver: bridge

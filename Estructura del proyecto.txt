@@ -1,0 +1,34 @@
+
+inversiones/
+├── .github/
+│   └── workflows/
+│       └── docker-build.yml
+├── data_collection/
+│   ├── __init__.py
+│   ├── etf_list.py
+│   ├── enhanced_scraper.py
+│   └── simple_scraper.py
+├── database/
+│   ├── __init__.py
+│   ├── models.py
+│   └── db_manager.py
+├── dashboard/
+│   ├── __init__.py
+│   └── app.py
+├── scripts/
+│   ├── init_db.py
+│   ├── populate_sample_data.py
+│   └── wait-for-postgres.sh
+├── .dockerignore
+├── .env.example
+├── .gitignore
+├── docker-compose.yml
+├── Dockerfile
+├── requirements.txt
+├── config.py
+├── dynamic_ranking.py
+├── scheduled_updates.py
+├── run_step_by_step.py
+└── README.md
+├── run_dynamic.py
+└── README.md

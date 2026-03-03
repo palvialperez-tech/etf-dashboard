@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS etf_analysis;
+GRANT ALL PRIVILEGES ON DATABASE etf_analysis TO postgres;

@@ -1,0 +1,24 @@
+# .dockerignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+etf_env/
+*.egg-info/
+dist/
+build/
+.env
+.git
+.gitignore
+README.md
+.vscode/
+.idea/
+*.log
+logs/*
+data/*.db
+*.db
+.DS_Store
+docker-compose.override.yml
