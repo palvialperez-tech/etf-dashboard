@@ -1,8 +1,8 @@
-# ETF Dynamic Ranking System
+# Sistema de Ranking  de ETF's  para la inversion.
 
 Sistema de ranking dinámico de ETFs que evalúa y recomienda los mejores 20 ETFs basado en métricas de liquidez, costo y tracking error.
 
-## 🚀 Características
+## Características
 
 - 📊 Análisis de más de 150 ETFs de todas las categorías
 - 🏆 Ranking dinámico que se actualiza automáticamente
@@ -60,7 +60,7 @@ pip install -r requirements.txt
 # Crear base de datos
 createdb etf_analysis
 
-4.Ejecutar aplicación
+## 4.Ejecutar aplicación
 
 python run_dynamic.py
 
@@ -102,5 +102,8 @@ Crea tu rama de características (git checkout -b feature/AmazingFeature)
 Commit tus cambios (git commit -m 'Add AmazingFeature')
 
 Push a la rama (git push origin feature/AmazingFeature)
+
+
+
 
 Abre un Pull Request
