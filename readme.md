@@ -107,3 +107,13 @@ Push a la rama (git push origin feature/AmazingFeature)
 
 
 Abre un Pull Request
+Imagenes: 
+
+<img width="1875" height="887" alt="image" src="https://github.com/user-attachments/assets/00d8b02f-14ec-4958-b8e5-c91818424ec2" />
+
+<img width="1849" height="875" alt="image" src="https://github.com/user-attachments/assets/9448afd2-6fb1-4be8-b64e-9c7484303770" />
+
+<img width="1795" height="878" alt="image" src="https://github.com/user-attachments/assets/83410826-bb99-4bf6-b692-b1f1c5f00946" />
+
+
+
