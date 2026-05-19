@@ -85,9 +85,9 @@ Días de semana a las 10:00 AM (post-market)
 👨‍💻 Autor
 Patricio Alvial
 
-GitHub: @TuUsuario
+GitHub: @palvial-tech
 
-LinkedIn: Patricio Alvial
+LinkedIn: [Patricio Alvial](https://www.linkedin.com/in/pperezalvial/)
 
 📄 Licencia
 © 2026 Patricio Alvial - Todos los derechos reservados
